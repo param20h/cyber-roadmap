@@ -1,7 +1,7 @@
 # Cybersecurity Roadmap: Beginner to Advanced
-## A practical learning and certification plan for a 3rd-year B.Tech CSE student
+## A practical learning and certification plan
 
-**Version:** December 2026  
+**Version:** March 2026  
 **Suggested duration:** 9–12 months  
 **Suggested commitment:** 8–12 focused hours per week  
 **Outcome:** Strong foundations, hands-on lab experience, a focused specialization, a public portfolio, and a sensible certification plan.
